@@ -1,255 +1,355 @@
 
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#07182d">
 
-```html
 <title>Gazi Destek Savunma Yayıncılık Ltd. Şti. | Uluslararası Kurumsal Çözümler</title>
 
-<meta name="description" content="Gazi Destek Savunma Yayıncılık Ltd. Şti.; yayıncılık, kurumsal iletişim, marka tanıtımı ve menajerlik alanlarında profesyonel çözümler sunar. Türkiye ve Sırbistan merkezli uluslararası iş birlikleri.">
-
+<meta name="description" content="Gazi Destek Savunma Yayıncılık Ltd. Şti.; yayıncılık, kurumsal iletişim, marka tanıtımı ve menajerlik alanlarında profesyonel çözümler sunar. Türkiye ve Sırbistan arasında uluslararası iş birlikleri.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Gazi Destek Savunma Yayıncılık Ltd. Şti.">
-
 <link rel="canonical" href="https://emresdalgic-lgtm.github.io/gazi-destek/">
 
-<meta property="og:title" content="Gazi Destek Savunma Yayıncılık Ltd. Şti. | Uluslararası İş Birlikleri">
-<meta property="og:description" content="Yayıncılık, marka iletişimi, kurumsal tanıtım ve menajerlik alanlarında değer odaklı profesyonel çözümler. Türkiye – Sırbistan.">
-```
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://emresdalgic-lgtm.github.io/gazi-destek/">
-<meta property="og:image" content="https://emresdalgic-lgtm.github.io/gazi-destek/kapak.webp">
-<meta property="og:locale" content="tr_TR">
-<meta property="og:site_name" content="Gazi Destek">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gazi Destek Savunma Yayıncılık">
-<meta name="twitter:description" content="Türkiye ve Sırbistan arasında yayıncılık, tanıtım ve menajerlik hizmetleri.">
+<meta property="og:title" content="Gazi Destek Savunma Yayıncılık Ltd. Şti.">
+<meta property="og:description" content="Güçlü fikirler, stratejik iş birlikleri ve kalıcı değerler. Türkiye – Sırbistan.">
 
 <style>
 :root {
---navy:#07182d;
---navy2:#102b49;
---gold:#d9b568;
---cream:#f6f1e6;
---muted:#b9c4d1;
+  --navy: #07182d;
+  --navy2: #102b49;
+  --gold: #c9a45c;
+  --cream: #f5f2eb;
+  --white: #ffffff;
+  --text: #27364a;
 }
 
-* {box-sizing:border-box}
-html {scroll-behavior:smooth}
-body {
-margin:0;
-background:var(--navy);
-color:var(--cream);
-font-family:Arial,Helvetica,sans-serif;
-line-height:1.7;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-a {color:inherit;text-decoration:none}
-.wrap {width:min(1120px,92%);margin:auto}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.wrap {
+  width: min(1120px, 90%);
+  margin: auto;
+}
 
 header {
-position:sticky;
-top:0;
-z-index:10;
-background:rgba(5,18,34,.97);
-border-bottom:1px solid #d9b56855;
+  background: var(--navy);
+  border-bottom: 1px solid rgba(201,164,92,.35);
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
+
 .nav {
-min-height:76px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:20px;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
 }
+
 .brand {
-font-family:Georgia,serif;
-color:var(--gold);
-font-weight:bold;
-font-size:20px;
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 19px;
+  letter-spacing: 1px;
+  font-weight: bold;
+  text-decoration: none;
 }
-.navlinks {
-display:flex;
-gap:25px;
-align-items:center;
-font-size:14px;
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
 }
-.navlinks a:hover {color:var(--gold)}
-.lang {
-border:1px solid var(--gold);
-background:transparent;
-color:var(--cream);
-padding:9px 13px;
-border-radius:5px;
-cursor:pointer;
-font-weight:bold;
+
+nav a {
+  color: #f5f2eb;
+  text-decoration: none;
+  font-size: 14px;
+  transition: .2s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.language {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #b9c3ce;
+  font-size: 13px;
+}
+
+.language button {
+  background: none;
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.language button.active,
+.language button:hover {
+  color: var(--gold);
 }
 
 .hero {
-padding:28px 0 35px;
-background:radial-gradient(ellipse at 50% 0%,#16395d,#07182d 70%);
-}
-.hero img {
-display:block;
-width:100%;
-height:auto;
-max-height:490px;
-object-fit:cover;
-border:1px solid #d9b56888;
-box-shadow:0 18px 55px #0008;
+  background:
+    linear-gradient(90deg, rgba(7,24,45,.94), rgba(7,24,45,.58)),
+    url("kapak.webp") center/cover no-repeat;
+  min-height: 490px;
+  display: flex;
+  align-items: center;
+  color: white;
 }
 
-.intro {
-text-align:center;
-padding:45px 0 60px;
+.hero-content {
+  padding: 85px 0;
+  max-width: 760px;
 }
+
 .eyebrow {
-color:var(--gold);
-text-transform:uppercase;
-letter-spacing:3px;
-font-size:12px;
-}
-h1 {
-font:bold clamp(28px,4vw,45px) Georgia,serif;
-margin:12px 0;
-}
-.intro p {
-max-width:760px;
-margin:auto;
-color:var(--muted);
-font-size:17px;
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 22px;
 }
 
-section {padding:58px 0}
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.15;
+  font-weight: normal;
+  margin-bottom: 25px;
+}
+
+.hero p {
+  color: #e1e7ed;
+  font-size: 17px;
+  max-width: 690px;
+}
+
+.gold-line {
+  width: 75px;
+  height: 3px;
+  background: var(--gold);
+  margin: 30px 0;
+}
+
+.section {
+  padding: 85px 0;
+}
+
+.section-dark {
+  background: var(--navy);
+  color: white;
+}
+
 .section-title {
-text-align:center;
-margin:0 0 32px;
-font:bold clamp(25px,3vw,35px) Georgia,serif;
-color:var(--gold);
+  font-family: Georgia, serif;
+  font-size: 37px;
+  font-weight: normal;
+  color: var(--navy);
+  margin-bottom: 14px;
+}
+
+.section-dark .section-title {
+  color: white;
+}
+
+.section-subtitle {
+  color: #778394;
+  max-width: 700px;
+  margin-bottom: 42px;
+}
+
+.section-dark .section-subtitle {
+  color: #c2ccd7;
 }
 
 .cards {
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
 }
+
 .card {
-background:linear-gradient(145deg,#102b49,#0a1d33);
-border:1px solid #d9b56855;
-padding:28px 24px;
-border-radius:8px;
-min-height:190px;
-transition:.3s;
+  background: white;
+  padding: 32px 27px;
+  border: 1px solid #e8e1d3;
+  border-top: 3px solid var(--gold);
+  box-shadow: 0 12px 30px rgba(7,24,45,.05);
+  transition: .25s;
 }
+
 .card:hover {
-transform:translateY(-5px);
-border-color:var(--gold);
+  transform: translateY(-5px);
+  box-shadow: 0 18px 35px rgba(7,24,45,.1);
 }
-.num {
-font:bold 30px Georgia,serif;
-color:var(--gold);
+
+.card-number {
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin-bottom: 15px;
 }
+
 .card h3 {
-margin:8px 0;
-font:bold 22px Georgia,serif;
-}
-.card p {margin:0;color:var(--muted)}
-
-.about {
-background:#0a2038;
-border-top:1px solid #d9b56833;
-border-bottom:1px solid #d9b56833;
-}
-.about-inner {
-max-width:850px;
-margin:auto;
-text-align:center;
-}
-.about p {
-color:var(--muted);
-font-size:16px;
+  color: var(--navy);
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: normal;
+  margin-bottom: 13px;
 }
 
-.contact {text-align:center}
-.contact p {color:var(--muted)}
-.contact-details {
-display:flex;
-justify-content:center;
-flex-wrap:wrap;
-gap:14px;
-margin:28px 0;
+.card p {
+  color: #667386;
+  font-size: 14px;
 }
-.pill {
-border:1px solid #d9b56866;
-padding:12px 18px;
-border-radius:5px;
-background:#102b49;
-}
-.pill a:hover {color:var(--gold)}
 
-.cta {
-display:inline-block;
-background:var(--gold);
-color:#101b29;
-font-weight:bold;
-padding:13px 23px;
-border-radius:5px;
-margin:7px;
-transition:.2s;
+.about-box {
+  max-width: 850px;
+  border-left: 3px solid var(--gold);
+  padding-left: 30px;
 }
-.cta:hover {background:#f0d18c;transform:translateY(-2px)}
-.cta.secondary {
-background:transparent;
-border:1px solid var(--gold);
-color:var(--gold);
+
+.about-box p {
+  color: #d5dee8;
+  font-size: 17px;
+  margin-top: 20px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.contact-item {
+  background: white;
+  padding: 28px;
+  border: 1px solid #e8e1d3;
+}
+
+.contact-item h3 {
+  color: var(--navy);
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: normal;
+  margin-bottom: 8px;
+}
+
+.contact-item p,
+.contact-item a {
+  color: #596779;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+  color: #a47b32;
+}
+
+.contact-button {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy) !important;
+  padding: 12px 22px;
+  margin-top: 14px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: .2s;
+}
+
+.contact-button:hover {
+  background: #e0bd79;
 }
 
 footer {
-border-top:1px solid #d9b56844;
-padding:25px 0;
-color:#9eacbc;
-font-size:13px;
-text-align:center;
+  background: #04111f;
+  color: #aeb9c6;
+  padding: 28px 0;
+  text-align: center;
+  font-size: 13px;
 }
 
-/* Sabit WhatsApp butonu */
-.whatsapp-fixed {
-position:fixed;
-right:22px;
-bottom:22px;
-z-index:20;
-background:#25D366;
-color:#fff;
-padding:13px 19px;
-border-radius:50px;
-font-weight:bold;
-box-shadow:0 5px 20px #0007;
+footer strong {
+  color: var(--gold);
+  font-weight: normal;
 }
-.whatsapp-fixed:hover {background:#1ebd5a}
 
-@media(max-width:760px) {
-.nav {
-padding:14px 0;
-flex-wrap:wrap;
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: #188b58;
+  color: white;
+  text-decoration: none;
+  padding: 13px 19px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  box-shadow: 0 5px 18px rgba(0,0,0,.2);
+  z-index: 20;
 }
-.navlinks {
-order:3;
-width:100%;
-justify-content:space-between;
-gap:8px;
-font-size:12px;
-}
-.cards {grid-template-columns:1fr}
-.hero {padding-top:14px}
-.hero img {max-height:none}
-.intro {padding:35px 0 42px}
-.whatsapp-fixed {
-right:14px;
-bottom:14px;
-}
+
+@media(max-width: 760px) {
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 15px 0;
+  }
+
+  nav {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .brand {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero {
+    min-height: 430px;
+  }
+
+  .cards,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 62px 0;
+  }
+
+  .section-title {
+    font-size: 31px;
+  }
 }
 </style>
 </head>
@@ -257,196 +357,236 @@ bottom:14px;
 <body>
 
 <header>
-<div class="wrap nav" style="justify-content:center; flex-wrap:wrap;">
-<nav class="navlinks">
-<a href="#about" data-tr="Hakkımızda" data-sr="O nama">Hakkımızda</a>
-<a href="#services" data-tr="Hizmetlerimiz" data-sr="Naše usluge">Hizmetlerimiz</a>
-<a href="#contact" data-tr="İletişim" data-sr="Kontakt">İletişim</a>
-</nav>
+  <div class="wrap nav">
+    <a class="brand" href="#anasayfa">GAZİ DESTEK</a>
 
-<button class="lang" id="language" type="button">TR | SR</button>
+    <nav>
+      <a href="#hakkimizda" data-tr="Hakkımızda" data-sr="O nama">Hakkımızda</a>
+      <a href="#hizmetler" data-tr="Faaliyet Alanlarımız" data-sr="Naše delatnosti">Faaliyet Alanlarımız</a>
+      <a href="#iletisim" data-tr="İletişim" data-sr="Kontakt">İletişim</a>
+    </nav>
 
-</div>
+    <div class="language">
+      <button id="trBtn" class="active" onclick="setLang('tr')">TR</button>
+      |
+      <button id="srBtn" onclick="setLang('sr')">SR</button>
+    </div>
+  </div>
 </header>
 
 <main>
 
-<div class="hero wrap">
-<img src="kapak.webp" alt="Gazi Destek Savunma Yayıncılık kurumsal görseli">
-</div>
+<section class="hero" id="anasayfa">
+  <div class="wrap hero-content">
+    <div class="eyebrow"
+      data-tr="Yayıncılık • Tanıtım • Menajerlik"
+      data-sr="Izdavaštvo • Promocija • Menadžment">
+      Yayıncılık • Tanıtım • Menajerlik
+    </div>
 
-<div class="wrap intro">
+    <h1
+      data-tr="Güçlü Fikirler. Stratejik İş Birlikleri. Kalıcı Değerler."
+      data-sr="Snažne ideje. Strateška partnerstva. Trajne vrednosti.">
+      Güçlü Fikirler. Stratejik İş Birlikleri. Kalıcı Değerler.
+    </h1>
 
-<div class="eyebrow"
-data-tr="Gazi Destek Savunma Yayıncılık Ltd. Şti."
-data-sr="Gazi Destek Savunma Yayıncılık d.o.o.">
-Gazi Destek Savunma Yayıncılık Ltd. Şti.
-</div>
+    <div class="gold-line"></div>
 
-<h1
-data-tr="Bilgi, güven ve güçlü iş birlikleri"
-data-sr="Znanje, poverenje i snažna partnerstva">
-Bilgi, güven ve güçlü iş birlikleri
-</h1>
-
-<p
-data-tr="Yayıncılık, tanıtım ve menajerlik alanlarında faaliyet gösteren şirketimiz; nitelikli çalışmalar ve güvene dayalı iş birlikleri geliştirmeyi hedefler."
-data-sr="Naša kompanija posluje u oblastima izdavaštva, promocije i menadžmenta, sa ciljem razvoja kvalitetnih projekata i partnerstava zasnovanih na poverenju.">
-Yayıncılık, tanıtım ve menajerlik alanlarında faaliyet gösteren şirketimiz; nitelikli çalışmalar ve güvene dayalı iş birlikleri geliştirmeyi hedefler.
-</p>
-
-</div>
-
-<section id="services">
-<div class="wrap">
-
-<h2 class="section-title"
-data-tr="Faaliyet Alanlarımız"
-data-sr="Oblasti delovanja">
-Faaliyet Alanlarımız
-</h2>
-
-<div class="cards">
-
-<article class="card">
-<div class="num">01</div>
-<h3 data-tr="Yayıncılık" data-sr="Izdavaštvo">Yayıncılık</h3>
-<p data-tr="Yayıncılık alanında içerik, yayın ve proje çalışmaları."
-data-sr="Sadržaji, izdavaštvo i projektne aktivnosti.">
-Yayıncılık alanında içerik, yayın ve proje çalışmaları.
-</p>
-</article>
-
-<article class="card">
-<div class="num">02</div>
-<h3 data-tr="Tanıtım" data-sr="Promocija">Tanıtım</h3>
-<p data-tr="Kurumsal tanıtım, marka iletişimi ve organizasyon çalışmaları."
-data-sr="Korporativna promocija, komunikacija brenda i organizacija.">
-Kurumsal tanıtım, marka iletişimi ve organizasyon çalışmaları.
-</p>
-</article>
-
-<article class="card">
-<div class="num">03</div>
-<h3 data-tr="Menajerlik" data-sr="Menadžment">Menajerlik</h3>
-<p data-tr="Menajerlik hizmetleri, temsil ve proje koordinasyonu."
-data-sr="Menadžment, zastupanje i koordinacija projekata.">
-Menajerlik hizmetleri, temsil ve proje koordinasyonu.
-</p>
-</article>
-
-</div>
-</div>
+    <p
+      data-tr="Yayıncılık, kurumsal iletişim, marka yönetimi ve menajerlik alanlarında yenilikçi yaklaşımlar geliştirerek projelere değer katıyoruz. Türkiye ve Sırbistan arasında güçlü iş bağlantıları ve sürdürülebilir iş birlikleri oluşturmayı hedefliyoruz."
+      data-sr="Razvijamo inovativne pristupe u oblastima izdavaštva, korporativnih komunikacija, upravljanja brendovima i menadžmenta. Naš cilj je stvaranje snažnih poslovnih veza i održivih partnerstava između Turske i Srbije.">
+      Yayıncılık, kurumsal iletişim, marka yönetimi ve menajerlik alanlarında yenilikçi yaklaşımlar geliştirerek projelere değer katıyoruz. Türkiye ve Sırbistan arasında güçlü iş bağlantıları ve sürdürülebilir iş birlikleri oluşturmayı hedefliyoruz.
+    </p>
+  </div>
 </section>
 
-<section class="about" id="about">
-<div class="wrap about-inner">
+<section class="section" id="hizmetler">
+  <div class="wrap">
+    <h2 class="section-title"
+      data-tr="Uzmanlık Alanlarımız"
+      data-sr="Oblasti naše stručnosti">
+      Uzmanlık Alanlarımız
+    </h2>
 
-<h2 class="section-title"
-data-tr="Hakkımızda"
-data-sr="O nama">Hakkımızda</h2>
+    <p class="section-subtitle"
+      data-tr="Farklı alanlardaki deneyimimizi profesyonel yaklaşım ve güven esaslı iş anlayışıyla bir araya getiriyoruz."
+      data-sr="Naše iskustvo iz različitih oblasti povezujemo sa profesionalnim pristupom i poslovanjem zasnovanim na poverenju.">
+      Farklı alanlardaki deneyimimizi profesyonel yaklaşım ve güven esaslı iş anlayışıyla bir araya getiriyoruz.
+    </p>
 
-<p
-data-tr="Gazi Destek Savunma Yayıncılık Ltd. Şti., yayıncılık, tanıtım ve menajerlik alanlarında faaliyet göstermek üzere çalışmalarını sürdürür. İş süreçlerinde güvenilirliği, kaliteyi ve uzun vadeli iş birliklerini esas alır. Türkiye ve Sırbistan merkezli iş bağlantılarını geliştirmeyi hedefler."
-data-sr="Gazi Destek Savunma Yayıncılık Ltd. Şti. razvija svoje aktivnosti u oblastima izdavaštva, promocije i menadžmenta. U poslovanju se oslanja na pouzdanost, kvalitet i dugoročna partnerstva. Cilj kompanije je razvoj poslovnih veza između Turske i Srbije.">
-Gazi Destek Savunma Yayıncılık Ltd. Şti., yayıncılık, tanıtım ve menajerlik alanlarında faaliyet göstermek üzere çalışmalarını sürdürür. İş süreçlerinde güvenilirliği, kaliteyi ve uzun vadeli iş birliklerini esas alır. Türkiye ve Sırbistan merkezli iş bağlantılarını geliştirmeyi hedefler.
-</p>
+    <div class="cards">
 
-</div>
+      <article class="card">
+        <div class="card-number">01</div>
+        <h3 data-tr="Yayıncılık ve İçerik Geliştirme"
+            data-sr="Izdavaštvo i razvoj sadržaja">
+          Yayıncılık ve İçerik Geliştirme
+        </h3>
+        <p
+          data-tr="Bilgi ve fikirleri nitelikli yayın projelerine dönüştüren, özgün içerik ve yayıncılık çalışmaları."
+          data-sr="Pretvaramo znanje i ideje u kvalitetne izdavačke projekte kroz originalne sadržaje i izdavačke aktivnosti.">
+          Bilgi ve fikirleri nitelikli yayın projelerine dönüştüren, özgün içerik ve yayıncılık çalışmaları.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="card-number">02</div>
+        <h3 data-tr="Kurumsal Tanıtım ve Marka İletişimi"
+            data-sr="Korporativna promocija i komunikacija brenda">
+          Kurumsal Tanıtım ve Marka İletişimi
+        </h3>
+        <p
+          data-tr="Kurumsal kimliği güçlendiren, marka değerini öne çıkaran stratejik tanıtım ve iletişim çözümleri."
+          data-sr="Strateška promotivna i komunikaciona rešenja koja jačaju korporativni identitet i ističu vrednost brenda.">
+          Kurumsal kimliği güçlendiren, marka değerini öne çıkaran stratejik tanıtım ve iletişim çözümleri.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="card-number">03</div>
+        <h3 data-tr="Menajerlik ve Proje Yönetimi"
+            data-sr="Menadžment i upravljanje projektima">
+          Menajerlik ve Proje Yönetimi
+        </h3>
+        <p
+          data-tr="Profesyonel temsil, organizasyon ve proje koordinasyonu süreçlerinde güvenilir ve çözüm odaklı yaklaşım."
+          data-sr="Pouzdan pristup profesionalnom zastupanju, organizaciji i koordinaciji projekata.">
+          Profesyonel temsil, organizasyon ve proje koordinasyonu süreçlerinde güvenilir ve çözüm odaklı yaklaşım.
+        </p>
+      </article>
+
+    </div>
+  </div>
 </section>
 
-<section class="contact" id="contact">
-<div class="wrap">
+<section class="section section-dark" id="hakkimizda">
+  <div class="wrap">
+    <div class="about-box">
+      <h2 class="section-title"
+        data-tr="Hakkımızda"
+        data-sr="O nama">
+        Hakkımızda
+      </h2>
 
-<h2 class="section-title"
-data-tr="İletişim"
-data-sr="Kontakt">İletişim</h2>
+      <div class="gold-line"></div>
 
-<p
-data-tr="İş birliği ve bilgi talepleriniz için bizimle iletişime geçebilirsiniz."
-data-sr="Za poslovnu saradnju i dodatne informacije, možete nas kontaktirati.">
-İş birliği ve bilgi talepleriniz için bizimle iletişime geçebilirsiniz.
-</p>
+      <p
+        data-tr="Gazi Destek Savunma Yayıncılık Ltd. Şti., yayıncılık, kurumsal tanıtım ve menajerlik alanlarında faaliyet gösteren bir şirkettir. Kalite, güvenilirlik ve profesyonellik ilkeleri doğrultusunda çalışmalarını sürdürerek ulusal ve uluslararası ölçekte iş birlikleri geliştirmeyi amaçlamaktadır."
+        data-sr="Gazi Destek Savunma Yayıncılık d.o.o. je kompanija koja posluje u oblastima izdavaštva, korporativne promocije i menadžmenta. Svoj rad zasniva na kvalitetu, pouzdanosti i profesionalnosti, sa ciljem razvoja nacionalnih i međunarodnih poslovnih partnerstava.">
+        Gazi Destek Savunma Yayıncılık Ltd. Şti., yayıncılık, kurumsal tanıtım ve menajerlik alanlarında faaliyet gösteren bir şirkettir. Kalite, güvenilirlik ve profesyonellik ilkeleri doğrultusunda çalışmalarını sürdürerek ulusal ve uluslararası ölçekte iş birlikleri geliştirmeyi amaçlamaktadır.
+      </p>
 
-<div class="contact-details">
+      <p
+        data-tr="Türkiye ile Sırbistan arasındaki ticari ve kurumsal bağlantıların güçlendirilmesini hedefleyen şirketimiz, sürdürülebilir değer üretmeye ve uzun vadeli iş ilişkileri kurmaya odaklanmaktadır."
+        data-sr="Naša kompanija teži jačanju poslovnih i institucionalnih veza između Turske i Srbije, sa fokusom na stvaranje održivih vrednosti i dugoročnih poslovnih odnosa.">
+        Türkiye ile Sırbistan arasındaki ticari ve kurumsal bağlantıların güçlendirilmesini hedefleyen şirketimiz, sürdürülebilir değer üretmeye ve uzun vadeli iş ilişkileri kurmaya odaklanmaktadır.
+      </p>
+    </div>
+  </div>
+</section>
 
-<div class="pill">
-WhatsApp: +381 62 187 6297
-</div>
-<div class="pill">
-<a href="mailto:emre.s.dalgic@gmail.com">
-E-posta: emre.s.dalgic@gmail.com
-</a>
-</div>
-<div class="pill"
-data-tr="Çankaya / Ankara, Türkiye"
-data-sr="Čankaja / Ankara, Turska">
-Çankaya / Ankara, Türkiye
-</div>
+<section class="section" id="iletisim">
+  <div class="wrap">
+    <h2 class="section-title"
+      data-tr="İletişim"
+      data-sr="Kontakt">
+      İletişim
+    </h2>
 
-</div>
+    <p class="section-subtitle"
+      data-tr="İş birliği, proje ve kurumsal bilgi talepleriniz için bizimle iletişime geçebilirsiniz."
+      data-sr="Za poslovnu saradnju, projekte i korporativne informacije možete nas kontaktirati.">
+      İş birliği, proje ve kurumsal bilgi talepleriniz için bizimle iletişime geçebilirsiniz.
+    </p>
 
-<a class="cta"
-href="https://wa.me/381621876297"
-target="_blank"
-rel="noopener"
-data-tr="WhatsApp üzerinden iletişim"
-data-sr="Kontakt putem WhatsApp-a">
-WhatsApp üzerinden iletişim
-</a>
+    <div class="contact-grid">
 
-<a class="cta secondary"
-href="mailto:emre.s.dalgic@gmail.com"
-data-tr="E-posta gönder"
-data-sr="Pošaljite e-mail">
-E-posta gönder
-</a>
+      <div class="contact-item">
+        <h3 data-tr="Telefon ve WhatsApp"
+            data-sr="Telefon i WhatsApp">
+          Telefon ve WhatsApp
+        </h3>
+        <p>+381 62 187 6297</p>
+        <a class="contact-button"
+           href="https://wa.me/381621876297"
+           target="_blank"
+           rel="noopener"
+           data-tr="WhatsApp Üzerinden İletişim"
+           data-sr="Kontakt putem WhatsApp-a">
+          WhatsApp Üzerinden İletişim
+        </a>
+      </div>
 
-</div>
+      <div class="contact-item">
+        <h3 data-tr="E-posta"
+            data-sr="E-pošta">
+          E-posta
+        </h3>
+        <p><a href="mailto:emre.s.dalgic@gmail.com">emre.s.dalgic@gmail.com</a></p>
+        <a class="contact-button"
+           href="mailto:emre.s.dalgic@gmail.com"
+           data-tr="E-posta Gönder"
+           data-sr="Pošaljite e-poštu">
+          E-posta Gönder
+        </a>
+      </div>
+
+      <div class="contact-item">
+        <h3 data-tr="Türkiye Ofis Konumu"
+            data-sr="Lokacija kancelarije u Turskoj">
+          Türkiye Ofis Konumu
+        </h3>
+        <p>Çankaya / Ankara, Türkiye</p>
+      </div>
+
+      <div class="contact-item">
+        <h3 data-tr="Uluslararası İş Birliği"
+            data-sr="Međunarodna saradnja">
+          Uluslararası İş Birliği
+        </h3>
+        <p
+          data-tr="Türkiye – Sırbistan"
+          data-sr="Turska – Srbija">
+          Türkiye – Sırbistan
+        </p>
+      </div>
+
+    </div>
+  </div>
 </section>
 
 </main>
 
 <footer>
-<div class="wrap">
-© <span id="year"></span>
-Gazi Destek Savunma Yayıncılık Ltd. Şti.
-<span data-tr="— Tüm hakları saklıdır."
-data-sr="— Sva prava zadržana.">
-— Tüm hakları saklıdır.
-</span>
-</div>
+  <div class="wrap">
+    <strong>Gazi Destek Savunma Yayıncılık Ltd. Şti.</strong>
+    <p>© <span id="year"></span> ·
+      <span data-tr="Tüm hakları saklıdır."
+            data-sr="Sva prava zadržana.">
+        Tüm hakları saklıdır.
+      </span>
+    </p>
+  </div>
 </footer>
 
-<a class="whatsapp-fixed"
-href="https://wa.me/381621876297"
-target="_blank"
-rel="noopener"
-aria-label="WhatsApp ile iletişim">
-WhatsApp
-</a>
+<a class="whatsapp-float"
+   href="https://wa.me/381621876297"
+   target="_blank"
+   rel="noopener">WhatsApp</a>
 
 <script>
-const btn = document.getElementById('language');
-let lang = 'tr';
+function setLang(lang) {
+  document.querySelectorAll("[data-tr][data-sr]").forEach(function(el) {
+    el.textContent = el.getAttribute("data-" + lang);
+  });
 
-function setLang(next) {
-lang = next;
-document.documentElement.lang = next;
+  document.documentElement.lang = lang;
 
-document.querySelectorAll('[data-tr]').forEach(el => {
-el.textContent = el.dataset[next];
-});
-
-btn.textContent = next === 'tr' ? 'TR | SR' : 'SR | TR';
+  document.getElementById("trBtn").classList.toggle("active", lang === "tr");
+  document.getElementById("srBtn").classList.toggle("active", lang === "sr");
 }
 
-btn.addEventListener('click', () => {
-setLang(lang === 'tr' ? 'sr' : 'tr');
-});
-
-document.getElementById('year').textContent =
-new Date().getFullYear();
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
