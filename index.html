@@ -24,165 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
 
-/* FAALIYET KARTLARI - TIKLANABILIR BILGI ALANI */
-
-.services .card summary {
-  display: block;
-  cursor: pointer;
-  list-style: none;
-}
-
-.services .card summary::-webkit-details-marker {
-  display: none;
-}
-
-.services .card summary::marker {
-  content: "";
-}
-
-.services .card summary .card-content {
-  padding-bottom: 22px;
-}
-
-.services .card summary::after {
-  content: "＋ Ayrıntılı Bilgi";
-  display: block;
-  margin: 0 25px 22px;
-  color: #d7b46a;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.services .card[open] summary::after {
-  content: "－ Bilgiyi Kapat";
-}
-
-.services .card .detail-content {
-  padding: 0 25px 28px;
-  color: #d0d9e4;
-  font-family: "Lato", sans-serif;
-  font-size: 14px;
-  line-height: 1.9;
-  border-top: 1px solid rgba(215, 180, 106, 0.3);
-}
-
-.services .card .detail-content p {
-  padding-top: 17px;
-}
-
 <style>
-  /* FAALİYET ALANLARI - FOTOĞRAFLI KART TASARIMI */
-
-.services .cards {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 25px;
-  margin-top: 42px;
-  align-items: stretch;
-}
-
-.services .card {
-  position: relative;
-  overflow: hidden;
-  padding: 0;
-  border: 1px solid rgba(201, 164, 92, 0.35);
-  border-radius: 16px;
-  background: linear-gradient(160deg, #102b48, #07182d);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.services .card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.32);
-}
-
-.services .card-image {
-  position: relative;
-  width: 100%;
-  height: 225px;
-  overflow: hidden;
-  background: #102b48;
-}
-
-.services .card-image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.6s ease;
-}
-
-.services .card:hover .card-image img {
-  transform: scale(1.07);
-}
-
-.services .card-image::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to top,
-    rgba(7, 24, 45, 0.65),
-    transparent 65%
-  );
-}
-
-.services .card-content {
-  position: relative;
-  padding: 25px 25px 30px;
-}
-
-.services .card .num {
-  display: inline-block;
-  margin-bottom: 13px;
-  color: #d7b46a;
-  font-family: "Cormorant Garamond", serif;
-  font-size: 30px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-
-.services .card h3 {
-  margin: 0 0 13px;
-  color: #f5e8c8;
-  font-family: "Cormorant Garamond", serif;
-  font-size: 25px;
-  line-height: 1.25;
-}
-
-.services .card p {
-  margin: 0;
-  color: #d0d9e4;
-  font-family: "Lato", sans-serif;
-  font-size: 15px;
-  line-height: 1.8;
-}
-
-@media (max-width: 850px) {
-  .services .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 600px) {
-  .services .cards {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .services .card-image {
-    height: 220px;
-  }
-
-  .services .card-content {
-    padding: 22px;
-  }
-
-  .services .card h3 {
-    font-size: 23px;
-  }
-}
 :root {
   --navy: #07182d;
   --navy2: #102b49;
@@ -324,7 +166,7 @@ h1 {
   font-weight: 600;
   line-height: 1.15;
   max-width: 1000px;
-  margin: 20px auto 20px;
+  margin: 20px auto;
   text-shadow: 0 4px 18px #0008;
 }
 
@@ -377,7 +219,7 @@ section {
   font-size: 15px;
 }
 
-/* FAALİYETLER */
+/* FAALİYET ALANLARI - FOTOĞRAFLI KART TASARIMI */
 
 .services {
   background: linear-gradient(180deg, #0a2038, #07182d);
@@ -385,63 +227,168 @@ section {
   border-bottom: 1px solid #d9b56855;
 }
 
-.cards {
+.services .cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px;
+  gap: 25px;
   width: 100%;
-  margin: 45px auto 0;
+  margin: 42px auto 0;
+  align-items: stretch;
 }
 
-.card {
+.services .card {
   position: relative;
-  background: linear-gradient(145deg, #142f4d, #081a30);
-  border: 1px solid #d9b56866;
-  border-radius: 12px;
-  padding: 38px 26px;
-  text-align: center;
-  transition: all .35s ease;
-  box-shadow: 0 12px 30px #0005;
   overflow: hidden;
+  padding: 0;
+  border: 1px solid rgba(201, 164, 92, 0.35);
+  border-radius: 16px;
+  background: linear-gradient(160deg, #102b48, #07182d);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
 }
 
-.card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 15%;
-  width: 70%;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
-}
-
-.card:hover {
+.services .card:hover {
   transform: translateY(-8px);
   border-color: var(--gold);
-  box-shadow: 0 18px 40px #0008;
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.32);
 }
 
-.num {
-  color: var(--gold);
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 46px;
-  font-weight: 600;
-  margin-bottom: 20px;
+/* FOTOĞRAF */
+
+.services .card-image {
+  position: relative;
+  width: 100%;
+  height: 225px;
+  overflow: hidden;
+  background: #102b48;
 }
 
-.card h3 {
-  color: var(--cream);
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 27px;
-  font-weight: 600;
-  margin-bottom: 16px;
-  line-height: 1.3;
+.services .card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
 }
 
-.card p {
-  color: #c1cbd7;
-  font-size: 15px;
+.services .card:hover .card-image img {
+  transform: scale(1.07);
+}
+
+.services .card-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(7, 24, 45, 0.65),
+    transparent 65%
+  );
+}
+
+/* KART BAŞLIĞI */
+
+.services .card summary {
+  display: block;
+  cursor: pointer;
+  list-style: none;
+  outline: none;
+}
+
+.services .card summary::-webkit-details-marker {
+  display: none;
+}
+
+.services .card summary::marker {
+  content: "";
+}
+
+.services .card summary .card-content {
+  position: relative;
+  padding: 25px 25px 22px;
+}
+
+.services .card .num {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #d7b46a;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.services .card h3 {
+  margin: 0 0 13px;
+  color: #f5e8c8;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  line-height: 1.25;
+}
+
+/* AYRINTILI BİLGİ YAZISI */
+
+.services .card summary::after {
+  content: "＋ Ayrıntılı Bilgi";
+  display: block;
+  margin: 0 25px 22px;
+  color: #d7b46a;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.services .card[open] summary::after {
+  content: "－ Bilgiyi Kapat";
+}
+
+.services .card .detail-content {
+  padding: 0 25px 28px;
+  color: #d0d9e4;
+  font-family: "Lato", sans-serif;
+  font-size: 14px;
   line-height: 1.9;
+  border-top: 1px solid rgba(215, 180, 106, 0.3);
+}
+
+.services .card .detail-content p {
+  padding-top: 17px;
+  margin: 0;
+  color: #d0d9e4;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.services .card summary:focus-visible {
+  outline: 2px solid #d7b46a;
+  outline-offset: -3px;
+}
+
+/* KARTLARIN MOBİL GÖRÜNÜMÜ */
+
+@media (max-width: 850px) {
+  .services .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .services .cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .services .card-image {
+    height: 220px;
+  }
+
+  .services .card summary .card-content {
+    padding: 22px;
+  }
+
+  .services .card h3 {
+    font-size: 23px;
+  }
 }
 
 /* HAKKIMIZDA */
@@ -590,7 +537,6 @@ footer strong {
 /* MOBİL */
 
 @media (max-width: 760px) {
-
   .nav {
     padding: 14px 0;
     flex-direction: column;
@@ -708,109 +654,123 @@ footer strong {
 
   </div>
 
-  
-<section class="services" id="hizmetler">
-  <div class="wrap">
+  <!-- FAALİYET ALANLARI -->
 
-    <h2 class="section-title"
-      data-tr="Faaliyet Alanlarımız"
-      data-sr="Naše delatnosti">
-      Faaliyet Alanlarımız
-    </h2>
+  <section class="services" id="hizmetler">
+    <div class="wrap">
 
-    <div class="script-subtitle"
-      data-tr="Uzmanlık • Güven • Profesyonellik"
-      data-sr="Stručnost • Poverenje • Profesionalnost">
-      Uzmanlık • Güven • Profesyonellik
+      <h2 class="section-title"
+        data-tr="Faaliyet Alanlarımız"
+        data-sr="Naše delatnosti">
+        Faaliyet Alanlarımız
+      </h2>
+
+      <div class="script-subtitle"
+        data-tr="Uzmanlık • Güven • Profesyonellik"
+        data-sr="Stručnost • Poverenje • Profesionalnost">
+        Uzmanlık • Güven • Profesyonellik
+      </div>
+
+      <p class="section-subtitle"
+        data-tr="Deneyimimizi profesyonel yaklaşım ve güven esaslı iş anlayışıyla bir araya getiriyoruz."
+        data-sr="Naše iskustvo povezujemo sa profesionalnim pristupom i poslovanjem zasnovanim na poverenju.">
+        Deneyimimizi profesyonel yaklaşım ve güven esaslı iş anlayışıyla bir araya getiriyoruz.
+      </p>
+
+      <div class="cards">
+
+        <!-- 01 YAYINCILIK -->
+
+        <details class="card">
+          <summary>
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=900&auto=format&fit=crop"
+                alt="Yayıncılık ve kitap çalışmaları"
+                loading="lazy">
+            </div>
+
+            <div class="card-content">
+              <div class="num">01</div>
+
+              <h3 data-tr="Yayıncılık ve İçerik Geliştirme"
+                  data-sr="Izdavaštvo i razvoj sadržaja">
+                Yayıncılık ve İçerik Geliştirme
+              </h3>
+            </div>
+          </summary>
+
+          <div class="detail-content">
+            <p
+              data-tr="Gazi Destek, yayıncılık alanında özgün fikirlerin nitelikli içeriklere dönüştürülmesini ve farklı yayın projelerinin geliştirilmesini hedefler. Kitap, dergi, kurumsal yayın ve tanıtım içerikleri başta olmak üzere; içerik planlama, metin hazırlama, yayın koordinasyonu ve editoryal süreçlere yönelik çalışmalar yürütür. Amacımız, bilgi ve fikirlerin profesyonel ve etkili biçimde okuyuculara ulaştırılmasına katkı sağlamaktır."
+              data-sr="Gazi Destek teži razvoju kvalitetnog sadržaja i izdavačkih projekata. Aktivnosti obuhvataju planiranje sadržaja, pripremu tekstova, koordinaciju izdavanja i uredničke procese za knjige, časopise i korporativne publikacije. Naš cilj je da doprinesemo profesionalnom predstavljanju informacija i ideja čitaocima.">
+              Gazi Destek, yayıncılık alanında özgün fikirlerin nitelikli içeriklere dönüştürülmesini ve farklı yayın projelerinin geliştirilmesini hedefler. Kitap, dergi, kurumsal yayın ve tanıtım içerikleri başta olmak üzere; içerik planlama, metin hazırlama, yayın koordinasyonu ve editoryal süreçlere yönelik çalışmalar yürütür. Amacımız, bilgi ve fikirlerin profesyonel ve etkili biçimde okuyuculara ulaştırılmasına katkı sağlamaktır.
+            </p>
+          </div>
+        </details>
+
+        <!-- 02 KURUMSAL TANITIM -->
+
+        <details class="card">
+          <summary>
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&auto=format&fit=crop"
+                alt="Kurumsal tanıtım ve iş birliği"
+                loading="lazy">
+            </div>
+
+            <div class="card-content">
+              <div class="num">02</div>
+
+              <h3 data-tr="Kurumsal Tanıtım ve Marka İletişimi"
+                  data-sr="Korporativna promocija i komunikacija brenda">
+                Kurumsal Tanıtım ve Marka İletişimi
+              </h3>
+            </div>
+          </summary>
+
+          <div class="detail-content">
+            <p
+              data-tr="Kurumsal tanıtım ve marka iletişimi, bir kurumun kimliğini, değerlerini ve faaliyetlerini doğru hedef kitleye ulaştırmanın önemli bir parçasıdır. Gazi Destek; kurumsal tanıtım çalışmaları, marka iletişimi, tanıtım içerikleri ve iletişim projelerinin planlanmasına yönelik hizmetler sunar. Hedefimiz, kurumların kendilerini daha güçlü, tutarlı ve profesyonel bir şekilde ifade etmelerine katkıda bulunmaktır."
+              data-sr="Korporativna promocija i komunikacija brenda važan su deo predstavljanja identiteta, vrednosti i aktivnosti jedne organizacije. Gazi Destek pruža usluge u oblasti korporativne promocije, komunikacije brenda, promotivnih sadržaja i planiranja komunikacionih projekata. Naš cilj je da doprinesemo jasnijem, doslednijem i profesionalnijem predstavljanju organizacija.">
+              Kurumsal tanıtım ve marka iletişimi, bir kurumun kimliğini, değerlerini ve faaliyetlerini doğru hedef kitleye ulaştırmanın önemli bir parçasıdır. Gazi Destek; kurumsal tanıtım çalışmaları, marka iletişimi, tanıtım içerikleri ve iletişim projelerinin planlanmasına yönelik hizmetler sunar. Hedefimiz, kurumların kendilerini daha güçlü, tutarlı ve profesyonel bir şekilde ifade etmelerine katkıda bulunmaktır.
+            </p>
+          </div>
+        </details>
+
+        <!-- 03 MENAJERLİK -->
+
+        <details class="card">
+          <summary>
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&auto=format&fit=crop"
+                alt="Proje yönetimi ve profesyonel çalışma"
+                loading="lazy">
+            </div>
+
+            <div class="card-content">
+              <div class="num">03</div>
+
+              <h3 data-tr="Menajerlik ve Proje Yönetimi"
+                  data-sr="Menadžment i upravljanje projektima">
+                Menajerlik ve Proje Yönetimi
+              </h3>
+            </div>
+          </summary>
+
+          <div class="detail-content">
+            <p
+              data-tr="Projelerin başarılı şekilde yürütülmesi; doğru planlama, koordinasyon ve profesyonel iletişim gerektirir. Gazi Destek; menajerlik, profesyonel temsil, iş birliği süreçleri, organizasyon ve proje koordinasyonu alanlarında çalışmalar yürütür. Farklı kişi ve kurumlar arasında iletişimin geliştirilmesini, iş süreçlerinin planlı ilerlemesini ve ortak hedefler doğrultusunda iş birlikleri kurulmasını amaçlar."
+              data-sr="Uspešna realizacija projekata zahteva dobro planiranje, koordinaciju i profesionalnu komunikaciju. Gazi Destek se bavi menadžmentom, profesionalnim zastupanjem, saradnjom, organizacijom i koordinacijom projekata. Cilj nam je unapređenje komunikacije između pojedinaca i organizacija, kao i razvoj saradnje usmerene ka zajedničkim ciljevima.">
+              Projelerin başarılı şekilde yürütülmesi; doğru planlama, koordinasyon ve profesyonel iletişim gerektirir. Gazi Destek; menajerlik, profesyonel temsil, iş birliği süreçleri, organizasyon ve proje koordinasyonu alanlarında çalışmalar yürütür. Farklı kişi ve kurumlar arasında iletişimin geliştirilmesini, iş süreçlerinin planlı ilerlemesini ve ortak hedefler doğrultusunda iş birlikleri kurulmasını amaçlar.
+            </p>
+          </div>
+        </details>
+
+      </div>
     </div>
+  </section>
 
-    <p class="section-subtitle"
-      data-tr="Deneyimimizi profesyonel yaklaşım ve güven esaslı iş anlayışıyla bir araya getiriyoruz."
-      data-sr="Naše iskustvo povezujemo sa profesionalnim pristupom i poslovanjem zasnovanim na poverenju.">
-      Deneyimimizi profesyonel yaklaşım ve güven esaslı iş anlayışıyla bir araya getiriyoruz.
-    </p>
-
-    <div class="cards">
-
-      <!-- YAYINCILIK -->
-      <details class="card">
-        <summary>
-          <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=900&auto=format&fit=crop"
-              alt="Yayıncılık ve kitap çalışmaları"
-              loading="lazy">
-          </div>
-          <div class="card-content">
-            <div class="num">01</div>
-            <h3 data-tr="Yayıncılık ve İçerik Geliştirme"
-                data-sr="Izdavaštvo i razvoj sadržaja">
-              Yayıncılık ve İçerik Geliştirme
-            </h3>
-          </div>
-        </summary>
-
-        <div class="detail-content">
-          <p data-tr="Gazi Destek, yayıncılık alanında özgün fikirlerin nitelikli içeriklere dönüştürülmesini ve farklı yayın projelerinin geliştirilmesini hedefler. Kitap, dergi, kurumsal yayın ve tanıtım içerikleri başta olmak üzere; içerik planlama, metin hazırlama, yayın koordinasyonu ve editoryal süreçlere yönelik çalışmalar yürütür. Amacımız, bilgi ve fikirlerin profesyonel ve etkili biçimde okuyuculara ulaştırılmasına katkı sağlamaktır."
-             data-sr="Gazi Destek teži razvoju kvalitetnog sadržaja i izdavačkih projekata. Aktivnosti obuhvataju planiranje sadržaja, pripremu tekstova, koordinaciju izdavanja i uredničke procese za knjige, časopise i korporativne publikacije. Naš cilj je da doprinesemo profesionalnom predstavljanju informacija i ideja čitaocima.">
-            Gazi Destek, yayıncılık alanında özgün fikirlerin nitelikli içeriklere dönüştürülmesini ve farklı yayın projelerinin geliştirilmesini hedefler. Kitap, dergi, kurumsal yayın ve tanıtım içerikleri başta olmak üzere; içerik planlama, metin hazırlama, yayın koordinasyonu ve editoryal süreçlere yönelik çalışmalar yürütür. Amacımız, bilgi ve fikirlerin profesyonel ve etkili biçimde okuyuculara ulaştırılmasına katkı sağlamaktır.
-          </p>
-        </div>
-      </details>
-
-      <!-- KURUMSAL TANITIM -->
-      <details class="card">
-        <summary>
-          <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&auto=format&fit=crop"
-              alt="Kurumsal tanıtım ve iş birliği"
-              loading="lazy">
-          </div>
-          <div class="card-content">
-            <div class="num">02</div>
-            <h3 data-tr="Kurumsal Tanıtım ve Marka İletişimi"
-                data-sr="Korporativna promocija i komunikacija brenda">
-              Kurumsal Tanıtım ve Marka İletişimi
-            </h3>
-          </div>
-        </summary>
-
-        <div class="detail-content">
-          <p data-tr="Kurumsal tanıtım ve marka iletişimi, bir kurumun kimliğini, değerlerini ve faaliyetlerini doğru hedef kitleye ulaştırmanın önemli bir parçasıdır. Gazi Destek; kurumsal tanıtım çalışmaları, marka iletişimi, tanıtım içerikleri ve iletişim projelerinin planlanmasına yönelik hizmetler sunar. Hedefimiz, kurumların kendilerini daha güçlü, tutarlı ve profesyonel bir şekilde ifade etmelerine katkıda bulunmaktır."
-             data-sr="Korporativna promocija i komunikacija brenda važan su deo predstavljanja identiteta, vrednosti i aktivnosti jedne organizacije. Gazi Destek pruža usluge u oblasti korporativne promocije, komunikacije brenda, promotivnih sadržaja i planiranja komunikacionih projekata. Naš cilj je da doprinesemo jasnijem, doslednijem i profesionalnijem predstavljanju organizacija.">
-            Kurumsal tanıtım ve marka iletişimi, bir kurumun kimliğini, değerlerini ve faaliyetlerini doğru hedef kitleye ulaştırmanın önemli bir parçasıdır. Gazi Destek; kurumsal tanıtım çalışmaları, marka iletişimi, tanıtım içerikleri ve iletişim projelerinin planlanmasına yönelik hizmetler sunar. Hedefimiz, kurumların kendilerini daha güçlü, tutarlı ve profesyonel bir şekilde ifade etmelerine katkıda bulunmaktır.
-          </p>
-        </div>
-      </details>
-
-      <!-- MENAJERLIK -->
-      <details class="card">
-        <summary>
-          <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&auto=format&fit=crop"
-              alt="Proje yönetimi ve profesyonel çalışma"
-              loading="lazy">
-          </div>
-          <div class="card-content">
-            <div class="num">03</div>
-            <h3 data-tr="Menajerlik ve Proje Yönetimi"
-                data-sr="Menadžment i upravljanje projektima">
-              Menajerlik ve Proje Yönetimi
-            </h3>
-          </div>
-        </summary>
-
-        <div class="detail-content">
-          <p data-tr="Projelerin başarılı şekilde yürütülmesi; doğru planlama, koordinasyon ve profesyonel iletişim gerektirir. Gazi Destek; menajerlik, profesyonel temsil, iş birliği süreçleri, organizasyon ve proje koordinasyonu alanlarında çalışmalar yürütür. Farklı kişi ve kurumlar arasında iletişimin geliştirilmesini, iş süreçlerinin planlı ilerlemesini ve ortak hedefler doğrultusunda iş birlikleri kurulmasını amaçlar."
-             data-sr="Uspešna realizacija projekata zahteva dobro planiranje, koordinaciju i profesionalnu komunikaciju. Gazi Destek se bavi menadžmentom, profesionalnim zastupanjem, saradnjom, organizacijom i koordinacijom projekata. Cilj nam je unapređenje komunikacije između pojedinaca i organizacija, kao i razvoj saradnje usmerene ka zajedničkim ciljevima.">
-            Projelerin başarılı şekilde yürütülmesi; doğru planlama, koordinasyon ve profesyonel iletişim gerektirir. Gazi Destek; menajerlik, profesyonel temsil, iş birliği süreçleri, organizasyon ve proje koordinasyonu alanlarında çalışmalar yürütür. Farklı kişi ve kurumlar arasında iletişimin geliştirilmesini, iş süreçlerinin planlı ilerlemesini ve ortak hedefler doğrultusunda iş birlikleri kurulmasını amaçlar.
-          </p>
-        </div>
-      </details>
-
-    </div>
-  </div>
-</section>
-
+  <!-- HAKKIMIZDA -->
 
   <section class="about" id="hakkimizda">
     <div class="wrap">
@@ -853,6 +813,8 @@ footer strong {
       </div>
     </div>
   </section>
+
+  <!-- İLETİŞİM -->
 
   <section class="contact" id="iletisim">
     <div class="wrap">
