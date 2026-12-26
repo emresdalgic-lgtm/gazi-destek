@@ -18,7 +18,7 @@
 <meta property="og:description" content="Güçlü fikirler, stratejik iş birlikleri ve kalıcı değerler. Türkiye – Sırbistan.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://emresdalgic-lgtm.github.io/gazi-destek/">
-<meta property="og:image" content="https://emresdalgic-lgtm.github.io/gazi-destek/kapak.png">
+<meta property="og:image" content="https://emresdalgic-lgtm.github.io/gazi-destek/kapak.jpeg">
 
 <style>
 :root {
@@ -53,7 +53,7 @@ a {
 
 .wrap {
   width: 92%;
-  max-width: 1120pxpx;
+  max-width: 1120px;
   margin: 0 auto;
 }
 
@@ -66,6 +66,7 @@ header {
   background: #051222;
   border-bottom: 1px solid #d9b56855;
 }
+
 header .nav {
   display: flex;
   justify-content: center;
@@ -76,19 +77,13 @@ header .nav {
 header .navlinks {
   margin: 0 auto;
 }
+
 .nav {
   min-height: 76px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-}
-
-.brand {
-  color: var(--gold);
-  font-family: Georgia, serif;
-  font-size: 19px;
-  font-weight: bold;
 }
 
 .navlinks {
@@ -101,7 +96,7 @@ header .navlinks {
 .navlinks a {
   color: var(--cream);
   font-size: 14px;
-  transition: .2s;
+  transition: .25s;
 }
 
 .navlinks a:hover {
@@ -116,6 +111,7 @@ header .navlinks {
   padding: 8px 13px;
   cursor: pointer;
   font-weight: bold;
+  transition: .25s;
 }
 
 /* KAPAK */
@@ -186,7 +182,7 @@ h1 {
 /* GENEL BÖLÜMLER */
 
 section {
-  padding: 75px 0;
+  padding: 85px 0;
   text-align: center;
 }
 
@@ -206,13 +202,10 @@ section {
 
 /* FAALİYETLER */
 
-Faaliyet Alanlarımız
-
 .services {
   background: linear-gradient(180deg, #0a2038, #07182d);
   border-top: 1px solid #d9b56855;
   border-bottom: 1px solid #d9b56855;
-  position: relative;
 }
 
 .cards {
@@ -274,7 +267,7 @@ Faaliyet Alanlarımız
 /* HAKKIMIZDA */
 
 .about {
-  background: var(--navy);
+  background: radial-gradient(ellipse at center, #102b49, #07182d 75%);
 }
 
 .about-inner {
@@ -289,11 +282,13 @@ Faaliyet Alanlarımız
   height: 3px;
   background: var(--gold);
   margin: 25px auto;
+  box-shadow: 0 0 15px #d9b56866;
 }
 
 .about p {
   color: var(--muted);
   font-size: 16px;
+  line-height: 1.9;
   margin: 18px auto;
   text-align: center;
 }
@@ -308,24 +303,31 @@ Faaliyet Alanlarımız
 .contact-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 22px;
   width: 100%;
   max-width: 900px;
-  margin: 35px auto 0;
+  margin: 40px auto 0;
 }
 
 .contact-item {
-  background: linear-gradient(145deg, #102b49, #0a1d33);
-  border: 1px solid #d9b56855;
-  border-radius: 7px;
-  padding: 25px;
+  background: linear-gradient(145deg, #142f4d, #081a30);
+  border: 1px solid #d9b56866;
+  border-radius: 10px;
+  padding: 30px 25px;
   text-align: center;
+  transition: .3s;
+  box-shadow: 0 10px 25px #0004;
+}
+
+.contact-item:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
 }
 
 .contact-item h3 {
   color: var(--gold);
   font: bold 20px Georgia, serif;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .contact-item p {
@@ -345,7 +347,7 @@ Faaliyet Alanlarımız
   padding: 12px 22px;
   border-radius: 5px;
   margin-top: 15px;
-  transition: .2s;
+  transition: .25s;
 }
 
 .cta:hover {
@@ -357,15 +359,18 @@ Faaliyet Alanlarımız
 
 footer {
   border-top: 1px solid #d9b56844;
-  padding: 28px 0;
+  padding: 32px 0;
   color: #9eacbc;
   font-size: 13px;
   text-align: center;
+  background: #051222;
 }
 
 footer strong {
   color: var(--gold);
   font-weight: normal;
+  font-family: Georgia, serif;
+  font-size: 15px;
 }
 
 /* WHATSAPP */
@@ -381,6 +386,12 @@ footer strong {
   border-radius: 50px;
   font-weight: bold;
   box-shadow: 0 5px 20px #0007;
+  transition: .25s;
+}
+
+.whatsapp-fixed:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px #0009;
 }
 
 /* MOBİL */
@@ -391,34 +402,48 @@ footer strong {
     flex-direction: column;
   }
 
-  .brand {
-    text-align: center;
-  }
-
   .navlinks {
     flex-wrap: wrap;
     gap: 15px;
   }
 
   .hero {
-    padding: 18px 0;
+    padding: 0;
   }
 
   .hero img {
-    max-height: none;
+    width: 100%;
+    height: auto;
   }
 
   .intro {
-    padding: 35px 0 45px;
+    padding: 45px 18px 55px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .intro p {
+    font-size: 15px;
   }
 
   section {
-    padding: 55px 0;
+    padding: 60px 0;
   }
 
   .cards,
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 32px 22px;
   }
 
   .whatsapp-fixed {
@@ -434,8 +459,6 @@ footer strong {
 <header>
   <div class="wrap nav">
 
-    
-
     <nav class="navlinks">
       <a href="#hakkimizda" data-tr="Hakkımızda" data-sr="O nama">Hakkımızda</a>
       <a href="#hizmetler" data-tr="Faaliyet Alanlarımız" data-sr="Naše delatnosti">Faaliyet Alanlarımız</a>
@@ -443,9 +466,9 @@ footer strong {
     </nav>
 
     <div>
-  <button class="lang" id="trBtn" onclick="setLang('tr')">TR</button>
-  <button class="lang" id="srBtn" onclick="setLang('sr')">SR</button>
-</div>
+      <button class="lang" id="trBtn" onclick="setLang('tr')">TR</button>
+      <button class="lang" id="srBtn" onclick="setLang('sr')">SR</button>
+    </div>
 
   </div>
 </header>
@@ -665,16 +688,12 @@ footer strong {
 </a>
 
 <script>
-let currentLang = "tr";
-
 function setLang(lang) {
-  currentLang = lang;
-
   document.querySelectorAll("[data-tr][data-sr]").forEach(function(el) {
-    el.textContent = el.getAttribute("data-" + currentLang);
+    el.textContent = el.getAttribute("data-" + lang);
   });
 
-  document.documentElement.lang = currentLang;
+  document.documentElement.lang = lang;
 
   document.getElementById("trBtn").style.background =
     lang === "tr" ? "var(--gold)" : "transparent";
