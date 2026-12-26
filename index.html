@@ -411,7 +411,10 @@ footer strong {
       <a href="#iletisim" data-tr="İletişim" data-sr="Kontakt">İletişim</a>
     </nav>
 
-    <button class="lang" id="langBtn" onclick="toggleLang()">SR</button>
+    <div>
+  <button class="lang" id="trBtn" onclick="setLang('tr')">TR</button>
+  <button class="lang" id="srBtn" onclick="setLang('sr')">SR</button>
+</div>
 
   </div>
 </header>
@@ -633,17 +636,29 @@ footer strong {
 <script>
 let currentLang = "tr";
 
-function toggleLang() {
-  currentLang = currentLang === "tr" ? "sr" : "tr";
+function setLang(lang) {
+  currentLang = lang;
 
   document.querySelectorAll("[data-tr][data-sr]").forEach(function(el) {
     el.textContent = el.getAttribute("data-" + currentLang);
   });
 
   document.documentElement.lang = currentLang;
-  document.getElementById("langBtn").textContent =
-    currentLang === "tr" ? "SR" : "TR";
+
+  document.getElementById("trBtn").style.background =
+    lang === "tr" ? "var(--gold)" : "transparent";
+
+  document.getElementById("trBtn").style.color =
+    lang === "tr" ? "#101b29" : "var(--gold)";
+
+  document.getElementById("srBtn").style.background =
+    lang === "sr" ? "var(--gold)" : "transparent";
+
+  document.getElementById("srBtn").style.color =
+    lang === "sr" ? "#101b29" : "var(--gold)";
 }
+
+setLang("tr");
 
 document.getElementById("year").textContent =
   new Date().getFullYear();
