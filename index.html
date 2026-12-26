@@ -24,6 +24,57 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
 
+/* FAALIYET KARTLARI - TIKLANABILIR BILGI ALANI */
+
+.services .card summary {
+  display: block;
+  cursor: pointer;
+  list-style: none;
+}
+
+.services .card summary::-webkit-details-marker {
+  display: none;
+}
+
+.services .card summary::marker {
+  content: "";
+}
+
+.services .card summary .card-content {
+  padding-bottom: 22px;
+}
+
+.services .card summary::after {
+  content: "＋ Ayrıntılı Bilgi";
+  display: block;
+  margin: 0 25px 22px;
+  color: #d7b46a;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.services .card[open] summary::after {
+  content: "－ Bilgiyi Kapat";
+}
+
+.services .card .detail-content {
+  padding: 0 25px 28px;
+  color: #d0d9e4;
+  font-family: "Lato", sans-serif;
+  font-size: 14px;
+  line-height: 1.9;
+  border-top: 1px solid rgba(215, 180, 106, 0.3);
+}
+
+.services .card .detail-content p {
+  padding-top: 17px;
+}
+
+.services .card summary:focus-visible {
+  outline: 2px solid #d7b46a;
+  outline-offset: -3px;
+}
+
 <style>
   /* FAALİYET ALANLARI - FOTOĞRAFLI KART TASARIMI */
 
@@ -662,7 +713,8 @@ footer strong {
 
   </div>
 
-  <section class="services" id="hizmetler">
+  
+<section class="services" id="hizmetler">
   <div class="wrap">
 
     <h2 class="section-title"
@@ -685,87 +737,85 @@ footer strong {
 
     <div class="cards">
 
-      <!-- 01 YAYINCILIK -->
-      <article class="card">
-        <div class="card-image">
-          <img
-            src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=900&auto=format&fit=crop"
-            alt="Kitaplar ve yayıncılık çalışmaları"
-            loading="lazy">
-        </div>
+      <!-- YAYINCILIK -->
+      <details class="card">
+        <summary>
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=900&auto=format&fit=crop"
+              alt="Yayıncılık ve kitap çalışmaları"
+              loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="num">01</div>
+            <h3 data-tr="Yayıncılık ve İçerik Geliştirme"
+                data-sr="Izdavaštvo i razvoj sadržaja">
+              Yayıncılık ve İçerik Geliştirme
+            </h3>
+          </div>
+        </summary>
 
-        <div class="card-content">
-          <div class="num">01</div>
-
-          <h3
-            data-tr="Yayıncılık ve İçerik Geliştirme"
-            data-sr="Izdavaštvo i razvoj sadržaja">
-            Yayıncılık ve İçerik Geliştirme
-          </h3>
-
-          <p
-            data-tr="Özgün içerik, yayın projeleri ve nitelikli yayıncılık çalışmaları."
-            data-sr="Originalni sadržaji, izdavački projekti i kvalitetne izdavačke aktivnosti.">
-            Özgün içerik, yayın projeleri ve nitelikli yayıncılık çalışmaları.
+        <div class="detail-content">
+          <p data-tr="Gazi Destek, yayıncılık alanında özgün fikirlerin nitelikli içeriklere dönüştürülmesini ve farklı yayın projelerinin geliştirilmesini hedefler. Kitap, dergi, kurumsal yayın ve tanıtım içerikleri başta olmak üzere; içerik planlama, metin hazırlama, yayın koordinasyonu ve editoryal süreçlere yönelik çalışmalar yürütür. Amacımız, bilgi ve fikirlerin profesyonel ve etkili biçimde okuyuculara ulaştırılmasına katkı sağlamaktır."
+             data-sr="Gazi Destek teži razvoju kvalitetnog sadržaja i izdavačkih projekata. Aktivnosti obuhvataju planiranje sadržaja, pripremu tekstova, koordinaciju izdavanja i uredničke procese za knjige, časopise i korporativne publikacije. Naš cilj je da doprinesemo profesionalnom predstavljanju informacija i ideja čitaocima.">
+            Gazi Destek, yayıncılık alanında özgün fikirlerin nitelikli içeriklere dönüştürülmesini ve farklı yayın projelerinin geliştirilmesini hedefler. Kitap, dergi, kurumsal yayın ve tanıtım içerikleri başta olmak üzere; içerik planlama, metin hazırlama, yayın koordinasyonu ve editoryal süreçlere yönelik çalışmalar yürütür. Amacımız, bilgi ve fikirlerin profesyonel ve etkili biçimde okuyuculara ulaştırılmasına katkı sağlamaktır.
           </p>
         </div>
-      </article>
+      </details>
 
-      <!-- 02 KURUMSAL TANITIM -->
-      <article class="card">
-        <div class="card-image">
-          <img
-            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&auto=format&fit=crop"
-            alt="Kurumsal iş birliği ve iletişim"
-            loading="lazy">
-        </div>
+      <!-- KURUMSAL TANITIM -->
+      <details class="card">
+        <summary>
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&auto=format&fit=crop"
+              alt="Kurumsal tanıtım ve iş birliği"
+              loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="num">02</div>
+            <h3 data-tr="Kurumsal Tanıtım ve Marka İletişimi"
+                data-sr="Korporativna promocija i komunikacija brenda">
+              Kurumsal Tanıtım ve Marka İletişimi
+            </h3>
+          </div>
+        </summary>
 
-        <div class="card-content">
-          <div class="num">02</div>
-
-          <h3
-            data-tr="Kurumsal Tanıtım ve Marka İletişimi"
-            data-sr="Korporativna promocija i komunikacija brenda">
-            Kurumsal Tanıtım ve Marka İletişimi
-          </h3>
-
-          <p
-            data-tr="Kurumsal kimliği güçlendiren stratejik tanıtım ve iletişim çözümleri."
-            data-sr="Strateška promotivna i komunikaciona rešenja koja jačaju korporativni identitet.">
-            Kurumsal kimliği güçlendiren stratejik tanıtım ve iletişim çözümleri.
+        <div class="detail-content">
+          <p data-tr="Kurumsal tanıtım ve marka iletişimi, bir kurumun kimliğini, değerlerini ve faaliyetlerini doğru hedef kitleye ulaştırmanın önemli bir parçasıdır. Gazi Destek; kurumsal tanıtım çalışmaları, marka iletişimi, tanıtım içerikleri ve iletişim projelerinin planlanmasına yönelik hizmetler sunar. Hedefimiz, kurumların kendilerini daha güçlü, tutarlı ve profesyonel bir şekilde ifade etmelerine katkıda bulunmaktır."
+             data-sr="Korporativna promocija i komunikacija brenda važan su deo predstavljanja identiteta, vrednosti i aktivnosti jedne organizacije. Gazi Destek pruža usluge u oblasti korporativne promocije, komunikacije brenda, promotivnih sadržaja i planiranja komunikacionih projekata. Naš cilj je da doprinesemo jasnijem, doslednijem i profesionalnijem predstavljanju organizacija.">
+            Kurumsal tanıtım ve marka iletişimi, bir kurumun kimliğini, değerlerini ve faaliyetlerini doğru hedef kitleye ulaştırmanın önemli bir parçasıdır. Gazi Destek; kurumsal tanıtım çalışmaları, marka iletişimi, tanıtım içerikleri ve iletişim projelerinin planlanmasına yönelik hizmetler sunar. Hedefimiz, kurumların kendilerini daha güçlü, tutarlı ve profesyonel bir şekilde ifade etmelerine katkıda bulunmaktır.
           </p>
         </div>
-      </article>
+      </details>
 
-      <!-- 03 MENAJERLİK -->
-      <article class="card">
-        <div class="card-image">
-          <img
-            src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&auto=format&fit=crop"
-            alt="Proje yönetimi ve profesyonel çalışma"
-            loading="lazy">
-        </div>
+      <!-- MENAJERLIK -->
+      <details class="card">
+        <summary>
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&auto=format&fit=crop"
+              alt="Proje yönetimi ve profesyonel çalışma"
+              loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="num">03</div>
+            <h3 data-tr="Menajerlik ve Proje Yönetimi"
+                data-sr="Menadžment i upravljanje projektima">
+              Menajerlik ve Proje Yönetimi
+            </h3>
+          </div>
+        </summary>
 
-        <div class="card-content">
-          <div class="num">03</div>
-
-          <h3
-            data-tr="Menajerlik ve Proje Yönetimi"
-            data-sr="Menadžment i upravljanje projektima">
-            Menajerlik ve Proje Yönetimi
-          </h3>
-
-          <p
-            data-tr="Profesyonel temsil, organizasyon ve proje koordinasyonu hizmetleri."
-            data-sr="Usluge profesionalnog zastupanja, organizacije i koordinacije projekata.">
-            Profesyonel temsil, organizasyon ve proje koordinasyonu hizmetleri.
+        <div class="detail-content">
+          <p data-tr="Projelerin başarılı şekilde yürütülmesi; doğru planlama, koordinasyon ve profesyonel iletişim gerektirir. Gazi Destek; menajerlik, profesyonel temsil, iş birliği süreçleri, organizasyon ve proje koordinasyonu alanlarında çalışmalar yürütür. Farklı kişi ve kurumlar arasında iletişimin geliştirilmesini, iş süreçlerinin planlı ilerlemesini ve ortak hedefler doğrultusunda iş birlikleri kurulmasını amaçlar."
+             data-sr="Uspešna realizacija projekata zahteva dobro planiranje, koordinaciju i profesionalnu komunikaciju. Gazi Destek se bavi menadžmentom, profesionalnim zastupanjem, saradnjom, organizacijom i koordinacijom projekata. Cilj nam je unapređenje komunikacije između pojedinaca i organizacija, kao i razvoj saradnje usmerene ka zajedničkim ciljevima.">
+            Projelerin başarılı şekilde yürütülmesi; doğru planlama, koordinasyon ve profesyonel iletişim gerektirir. Gazi Destek; menajerlik, profesyonel temsil, iş birliği süreçleri, organizasyon ve proje koordinasyonu alanlarında çalışmalar yürütür. Farklı kişi ve kurumlar arasında iletişimin geliştirilmesini, iş süreçlerinin planlı ilerlemesini ve ortak hedefler doğrultusunda iş birlikleri kurulmasını amaçlar.
           </p>
         </div>
-      </article>
+      </details>
 
     </div>
   </div>
 </section>
+
 
   <section class="about" id="hakkimizda">
     <div class="wrap">
