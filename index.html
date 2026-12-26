@@ -194,50 +194,69 @@ section {
 
 /* FAALİYETLER */
 
+Faaliyet Alanlarımız
+
 .services {
-  background: #0a2038;
-  border-top: 1px solid #d9b56833;
-  border-bottom: 1px solid #d9b56833;
+  background: linear-gradient(180deg, #0a2038, #07182d);
+  border-top: 1px solid #d9b56855;
+  border-bottom: 1px solid #d9b56855;
+  position: relative;
 }
 
 .cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+  gap: 28px;
   width: 100%;
-  margin: 0 auto;
+  margin: 45px auto 0;
 }
 
 .card {
-  background: linear-gradient(145deg, #102b49, #0a1d33);
-  border: 1px solid #d9b56855;
-  border-top: 3px solid var(--gold);
-  border-radius: 7px;
-  padding: 30px 24px;
+  position: relative;
+  background: linear-gradient(145deg, #142f4d, #081a30);
+  border: 1px solid #d9b56866;
+  border-radius: 12px;
+  padding: 38px 26px;
   text-align: center;
-  transition: .25s;
+  transition: all .35s ease;
+  box-shadow: 0 12px 30px #0005;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 15%;
+  width: 70%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
 }
 
 .card:hover {
-  transform: translateY(-5px);
+  transform: translateY(-8px);
   border-color: var(--gold);
+  box-shadow: 0 18px 40px #0008;
 }
 
 .num {
   color: var(--gold);
-  font: bold 30px Georgia, serif;
-  margin-bottom: 12px;
+  font: bold 38px Georgia, serif;
+  margin-bottom: 20px;
+  text-shadow: 0 0 18px #d9b56844;
 }
 
 .card h3 {
   color: var(--cream);
-  font: bold 21px Georgia, serif;
-  margin-bottom: 12px;
+  font: bold 22px Georgia, serif;
+  margin-bottom: 16px;
+  line-height: 1.4;
 }
 
 .card p {
-  color: var(--muted);
-  font-size: 14px;
+  color: #c1cbd7;
+  font-size: 15px;
+  line-height: 1.8;
 }
 
 /* HAKKIMIZDA */
