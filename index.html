@@ -25,6 +25,118 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
+  /* FAALİYET ALANLARI - FOTOĞRAFLI KART TASARIMI */
+
+.services .cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 42px;
+  align-items: stretch;
+}
+
+.services .card {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid rgba(201, 164, 92, 0.35);
+  border-radius: 16px;
+  background: linear-gradient(160deg, #102b48, #07182d);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.services .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.32);
+}
+
+.services .card-image {
+  position: relative;
+  width: 100%;
+  height: 225px;
+  overflow: hidden;
+  background: #102b48;
+}
+
+.services .card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.services .card:hover .card-image img {
+  transform: scale(1.07);
+}
+
+.services .card-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(7, 24, 45, 0.65),
+    transparent 65%
+  );
+}
+
+.services .card-content {
+  position: relative;
+  padding: 25px 25px 30px;
+}
+
+.services .card .num {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #d7b46a;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.services .card h3 {
+  margin: 0 0 13px;
+  color: #f5e8c8;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  line-height: 1.25;
+}
+
+.services .card p {
+  margin: 0;
+  color: #d0d9e4;
+  font-family: "Lato", sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@media (max-width: 850px) {
+  .services .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .services .cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .services .card-image {
+    height: 220px;
+  }
+
+  .services .card-content {
+    padding: 22px;
+  }
+
+  .services .card h3 {
+    font-size: 23px;
+  }
+}
 :root {
   --navy: #07182d;
   --navy2: #102b49;
@@ -551,70 +663,109 @@ footer strong {
   </div>
 
   <section class="services" id="hizmetler">
-    <div class="wrap">
+  <div class="wrap">
 
-      <h2 class="section-title"
-        data-tr="Faaliyet Alanlarımız"
-        data-sr="Naše delatnosti">
-        Faaliyet Alanlarımız
-      </h2>
+    <h2 class="section-title"
+      data-tr="Faaliyet Alanlarımız"
+      data-sr="Naše delatnosti">
+      Faaliyet Alanlarımız
+    </h2>
 
-      <div class="script-subtitle"
-        data-tr="Uzmanlık • Güven • Profesyonellik"
-        data-sr="Stručnost • Poverenje • Profesionalnost">
-        Uzmanlık • Güven • Profesyonellik
-      </div>
+    <div class="script-subtitle"
+      data-tr="Uzmanlık • Güven • Profesyonellik"
+      data-sr="Stručnost • Poverenje • Profesionalnost">
+      Uzmanlık • Güven • Profesyonellik
+    </div>
 
-      <p class="section-subtitle"
-        data-tr="Deneyimimizi profesyonel yaklaşım ve güven esaslı iş anlayışıyla bir araya getiriyoruz."
-        data-sr="Naše iskustvo povezujemo sa profesionalnim pristupom i poslovanjem zasnovanim na poverenju.">
-        Deneyimimizi profesyonel yaklaşım ve güven esaslı iş anlayışıyla bir araya getiriyoruz.
-      </p>
+    <p class="section-subtitle"
+      data-tr="Deneyimimizi profesyonel yaklaşım ve güven esaslı iş anlayışıyla bir araya getiriyoruz."
+      data-sr="Naše iskustvo povezujemo sa profesionalnim pristupom i poslovanjem zasnovanim na poverenju.">
+      Deneyimimizi profesyonel yaklaşım ve güven esaslı iş anlayışıyla bir araya getiriyoruz.
+    </p>
 
-      <div class="cards">
+    <div class="cards">
 
-        <article class="card">
+      <!-- 01 YAYINCILIK -->
+      <article class="card">
+        <div class="card-image">
+          <img
+            src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=900&auto=format&fit=crop"
+            alt="Kitaplar ve yayıncılık çalışmaları"
+            loading="lazy">
+        </div>
+
+        <div class="card-content">
           <div class="num">01</div>
-          <h3 data-tr="Yayıncılık ve İçerik Geliştirme"
-              data-sr="Izdavaštvo i razvoj sadržaja">
+
+          <h3
+            data-tr="Yayıncılık ve İçerik Geliştirme"
+            data-sr="Izdavaštvo i razvoj sadržaja">
             Yayıncılık ve İçerik Geliştirme
           </h3>
+
           <p
             data-tr="Özgün içerik, yayın projeleri ve nitelikli yayıncılık çalışmaları."
             data-sr="Originalni sadržaji, izdavački projekti i kvalitetne izdavačke aktivnosti.">
             Özgün içerik, yayın projeleri ve nitelikli yayıncılık çalışmaları.
           </p>
-        </article>
+        </div>
+      </article>
 
-        <article class="card">
+      <!-- 02 KURUMSAL TANITIM -->
+      <article class="card">
+        <div class="card-image">
+          <img
+            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&auto=format&fit=crop"
+            alt="Kurumsal iş birliği ve iletişim"
+            loading="lazy">
+        </div>
+
+        <div class="card-content">
           <div class="num">02</div>
-          <h3 data-tr="Kurumsal Tanıtım ve Marka İletişimi"
-              data-sr="Korporativna promocija i komunikacija brenda">
+
+          <h3
+            data-tr="Kurumsal Tanıtım ve Marka İletişimi"
+            data-sr="Korporativna promocija i komunikacija brenda">
             Kurumsal Tanıtım ve Marka İletişimi
           </h3>
+
           <p
             data-tr="Kurumsal kimliği güçlendiren stratejik tanıtım ve iletişim çözümleri."
             data-sr="Strateška promotivna i komunikaciona rešenja koja jačaju korporativni identitet.">
             Kurumsal kimliği güçlendiren stratejik tanıtım ve iletişim çözümleri.
           </p>
-        </article>
+        </div>
+      </article>
 
-        <article class="card">
+      <!-- 03 MENAJERLİK -->
+      <article class="card">
+        <div class="card-image">
+          <img
+            src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&auto=format&fit=crop"
+            alt="Proje yönetimi ve profesyonel çalışma"
+            loading="lazy">
+        </div>
+
+        <div class="card-content">
           <div class="num">03</div>
-          <h3 data-tr="Menajerlik ve Proje Yönetimi"
-              data-sr="Menadžment i upravljanje projektima">
+
+          <h3
+            data-tr="Menajerlik ve Proje Yönetimi"
+            data-sr="Menadžment i upravljanje projektima">
             Menajerlik ve Proje Yönetimi
           </h3>
+
           <p
             data-tr="Profesyonel temsil, organizasyon ve proje koordinasyonu hizmetleri."
             data-sr="Usluge profesionalnog zastupanja, organizacije i koordinacije projekata.">
             Profesyonel temsil, organizasyon ve proje koordinasyonu hizmetleri.
           </p>
-        </article>
+        </div>
+      </article>
 
-      </div>
     </div>
-  </section>
+  </div>
+</section>
 
   <section class="about" id="hakkimizda">
     <div class="wrap">
