@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -85,6 +86,7 @@ header {
   justify-content: space-between;
   gap: 20px;
 }
+
 .brand-logo {
   width: 76px;
   height: 76px;
@@ -98,11 +100,12 @@ header {
     height: 90px;
   }
 }
+
 .navlinks {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 30px;
+  gap: 25px;
   margin: 0 auto;
 }
 
@@ -147,7 +150,7 @@ header {
   object-fit: cover;
 }
 
-/* EL YAZISI GENEL */
+/* EL YAZISI */
 
 .handwriting {
   font-family: 'Dancing Script', cursive;
@@ -272,8 +275,6 @@ section {
   box-shadow: 0 18px 38px rgba(0, 0, 0, 0.32);
 }
 
-/* FOTOĞRAF */
-
 .services .card-image {
   position: relative;
   width: 100%;
@@ -298,14 +299,8 @@ section {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    to top,
-    rgba(7, 24, 45, 0.65),
-    transparent 65%
-  );
+  background: linear-gradient(to top, rgba(7, 24, 45, 0.65), transparent 65%);
 }
-
-/* KART BAŞLIĞI */
 
 .services .card summary {
   display: block;
@@ -345,8 +340,6 @@ section {
   line-height: 1.25;
 }
 
-/* AYRINTILI BİLGİ */
-
 .services .card summary::after {
   content: "＋ Ayrıntılı Bilgi";
   display: block;
@@ -382,8 +375,6 @@ section {
   outline-offset: -3px;
 }
 
-/* MOBİL KARTLAR */
-
 @media (max-width: 600px) {
   .services .cards {
     grid-template-columns: 1fr;
@@ -401,6 +392,13 @@ section {
   .services .card h3 {
     font-size: 23px;
   }
+}
+
+/* TÜRKİYE - SIRBİSTAN */
+
+.international {
+  padding: 75px 0;
+  background: #102b49;
 }
 
 /* HAKKIMIZDA */
@@ -446,6 +444,155 @@ section {
   font-size: 43px;
   font-weight: 700;
   margin-top: 25px;
+}
+
+/* DİJİTAL ÖDEME MERKEZİ */
+
+.payment-section {
+  background: linear-gradient(180deg, #102b49, #07182d);
+  border-top: 1px solid #d9b56855;
+  border-bottom: 1px solid #d9b56855;
+}
+
+.payment-container {
+  max-width: 680px;
+  margin: 35px auto 0;
+  padding: 38px;
+  text-align: left;
+  background: linear-gradient(145deg, #102b49, #081a30);
+  border: 1px solid #d9b56877;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px #0004;
+}
+
+.payment-company {
+  text-align: center;
+  color: var(--cream);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(21px, 4vw, 30px);
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.payment-subtitle {
+  text-align: center;
+  color: var(--gold);
+  font-family: 'Dancing Script', cursive;
+  font-size: 27px;
+  margin-bottom: 30px;
+}
+
+.payment-label {
+  display: block;
+  color: var(--cream);
+  font-weight: 700;
+  font-size: 14px;
+  margin: 20px 0 9px;
+}
+
+.payment-select,
+.payment-input,
+.payment-textarea {
+  width: 100%;
+  padding: 14px 15px;
+  background: #07182d;
+  border: 1px solid #d9b56877;
+  border-radius: 6px;
+  color: var(--cream);
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  outline: none;
+}
+
+.payment-select:focus,
+.payment-input:focus,
+.payment-textarea:focus {
+  border-color: var(--gold);
+}
+
+.payment-select option {
+  background: #07182d;
+  color: white;
+}
+
+.payment-input::placeholder,
+.payment-textarea::placeholder {
+  color: #8998aa;
+}
+
+.payment-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.payment-info {
+  margin-top: 24px;
+  padding: 17px;
+  background: #07182d;
+  border-left: 3px solid var(--gold);
+  border-radius: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.payment-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 22px;
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.payment-status-dot {
+  width: 9px;
+  height: 9px;
+  background: #d9b568;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.payment-button {
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #6e7781;
+  color: white;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  cursor: not-allowed;
+  opacity: .75;
+}
+
+.payment-security {
+  margin-top: 17px;
+  text-align: center;
+  color: #aebbc9;
+  font-size: 12px;
+}
+
+.payment-security strong {
+  color: var(--gold);
+}
+
+@media (max-width: 600px) {
+  .payment-container {
+    padding: 23px 18px;
+  }
+
+  .payment-company {
+    font-size: 23px;
+  }
 }
 
 /* İLETİŞİM */
@@ -540,12 +687,12 @@ footer strong {
   background: #25D366;
   color: white;
   width: 58px;
-height: 58px;
-padding: 0;
-border-radius: 50%;
-display: flex;
-align-items: center;
-justify-content: center;
+  height: 58px;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   font-weight: 700;
   box-shadow: 0 5px 20px #0007;
   font-family: 'Lato', sans-serif;
@@ -562,11 +709,11 @@ justify-content: center;
 
   .navlinks {
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 13px;
   }
 
   .navlinks a {
-    font-size: 13px;
+    font-size: 12px;
   }
 
   .hero {
@@ -614,7 +761,6 @@ justify-content: center;
     bottom: 14px;
   }
 }
-
 </style>
 
 <!-- SEO YAPILANDIRILMIŞ VERİLER -->
@@ -647,16 +793,18 @@ justify-content: center;
 
 <header>
   <div class="wrap nav">
-  <a href="#anasayfa" aria-label="Gazi Destek Ana Sayfa">
-  <img
-    class="brand-logo"
-    src="Gazi%20Destek%20Ankara%20Kurumsal%20Armas%C4%B1.png"
-    alt="Gazi Destek Ankara Kurumsal Arması">
-</a>
+
+    <a href="#anasayfa" aria-label="Gazi Destek Ana Sayfa">
+      <img
+        class="brand-logo"
+        src="Gazi%20Destek%20Ankara%20Kurumsal%20Armas%C4%B1.png"
+        alt="Gazi Destek Ankara Kurumsal Arması">
+    </a>
 
     <nav class="navlinks">
       <a href="#hakkimizda" data-tr="Hakkımızda" data-sr="O nama">Hakkımızda</a>
       <a href="#hizmetler" data-tr="Faaliyet Alanlarımız" data-sr="Naše delatnosti">Faaliyet Alanlarımız</a>
+      <a href="#odeme">Online Ödeme</a>
       <a href="#iletisim" data-tr="İletişim" data-sr="Kontakt">İletişim</a>
     </nav>
 
@@ -727,16 +875,12 @@ justify-content: center;
 
       <div class="cards">
 
-        <!-- 01 YAYINCILIK -->
-
         <details class="card">
           <summary>
             <div class="card-image">
               <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=900&auto=format&fit=crop"
-                alt="Yayıncılık ve kitap çalışmaları"
-                loading="lazy">
+                alt="Yayıncılık ve kitap çalışmaları" loading="lazy">
             </div>
-
             <div class="card-content">
               <div class="num">01</div>
               <h3 data-tr="Yayıncılık ve İçerik Geliştirme"
@@ -745,7 +889,6 @@ justify-content: center;
               </h3>
             </div>
           </summary>
-
           <div class="detail-content">
             <p
               data-tr="Gazi Destek, yayıncılık alanında özgün fikirlerin nitelikli içeriklere dönüştürülmesini ve farklı yayın projelerinin geliştirilmesini hedefler. Kitap, dergi, kurumsal yayın ve tanıtım içerikleri başta olmak üzere; içerik planlama, metin hazırlama, yayın koordinasyonu ve editoryal süreçlere yönelik çalışmalar yürütür. Amacımız, bilgi ve fikirlerin profesyonel ve etkili biçimde okuyuculara ulaştırılmasına katkı sağlamaktır."
@@ -755,16 +898,12 @@ justify-content: center;
           </div>
         </details>
 
-        <!-- 02 REKLAM VE TANITIM -->
-
         <details class="card">
           <summary>
             <div class="card-image">
               <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&auto=format&fit=crop"
-                alt="Reklam, tanıtım ve marka iletişimi"
-                loading="lazy">
+                alt="Reklam, tanıtım ve marka iletişimi" loading="lazy">
             </div>
-
             <div class="card-content">
               <div class="num">02</div>
               <h3 data-tr="Reklam ve Kurumsal Tanıtım"
@@ -773,7 +912,6 @@ justify-content: center;
               </h3>
             </div>
           </summary>
-
           <div class="detail-content">
             <p
               data-tr="Reklam ve kurumsal tanıtım, bir kurumun kimliğini, değerlerini ve faaliyetlerini doğru hedef kitleye ulaştırmanın önemli bir parçasıdır. Gazi Destek; marka iletişimi, tanıtım içerikleri, kurumsal kimlik ve iletişim projelerinin planlanmasına yönelik çalışmalar yürütür. Hedefimiz, kurumların kendilerini güçlü, tutarlı ve profesyonel bir şekilde ifade etmelerine katkıda bulunmaktır."
@@ -783,16 +921,12 @@ justify-content: center;
           </div>
         </details>
 
-        <!-- 03 MENAJERLİK -->
-
         <details class="card">
           <summary>
             <div class="card-image">
               <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&auto=format&fit=crop"
-                alt="Menajerlik ve proje yönetimi"
-                loading="lazy">
+                alt="Menajerlik ve proje yönetimi" loading="lazy">
             </div>
-
             <div class="card-content">
               <div class="num">03</div>
               <h3 data-tr="Menajerlik ve Proje Yönetimi"
@@ -801,7 +935,6 @@ justify-content: center;
               </h3>
             </div>
           </summary>
-
           <div class="detail-content">
             <p
               data-tr="Projelerin başarılı şekilde yürütülmesi; doğru planlama, koordinasyon ve profesyonel iletişim gerektirir. Gazi Destek; menajerlik, profesyonel temsil, iş birliği süreçleri, organizasyon ve proje koordinasyonu alanlarında çalışmalar yürütür. Farklı kişi ve kurumlar arasında iletişimin geliştirilmesini, iş süreçlerinin planlı ilerlemesini ve ortak hedefler doğrultusunda iş birlikleri kurulmasını amaçlar."
@@ -811,16 +944,12 @@ justify-content: center;
           </div>
         </details>
 
-        <!-- 04 SAVUNMA VE GÜVENLİK -->
-
         <details class="card">
           <summary>
             <div class="card-image">
               <img src="savunma-guvenlik.jpg"
-                alt="Savunma ve güvenlik temalı radar görseli"
-                loading="lazy">
+                alt="Savunma ve güvenlik temalı radar görseli" loading="lazy">
             </div>
-
             <div class="card-content">
               <div class="num">04</div>
               <h3 data-tr="Savunma ve Güvenlik"
@@ -829,7 +958,6 @@ justify-content: center;
               </h3>
             </div>
           </summary>
-
           <div class="detail-content">
             <p
               data-tr="Gazi Destek; savunma ve güvenlik alanlarında yayıncılık, reklam, kurumsal tanıtım ve iletişim çalışmalarına odaklanır. Sektörel bilgi ve içeriklerin hazırlanması, tanıtım faaliyetlerinin geliştirilmesi ve ilgili kurumlar arasında profesyonel iletişimin desteklenmesini hedefler."
@@ -845,7 +973,7 @@ justify-content: center;
 
   <!-- TÜRKİYE - SIRBİSTAN İŞ BİRLİĞİ -->
 
-  <section id="uluslararasi" style="padding:75px 0; background:#102b49;">
+  <section class="international" id="uluslararasi">
     <div class="wrap" style="text-align:center;">
 
       <h2 class="section-title"
@@ -882,8 +1010,6 @@ justify-content: center;
 
     </div>
   </section>
-
-  <!-- TÜRKİYE - SIRBİSTAN İŞ BİRLİĞİ SON -->
 
   <!-- HAKKIMIZDA -->
 
@@ -924,6 +1050,89 @@ justify-content: center;
         </div>
 
         <div class="signature">Gazi Destek</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DİJİTAL ÖDEME MERKEZİ -->
+
+  <section class="payment-section" id="odeme">
+    <div class="wrap">
+
+      <h2 class="section-title">
+        Güvenli Dijital Ödeme Merkezi
+      </h2>
+
+      <div class="script-subtitle">
+        Gazi Destek Savunma Yayıncılık Ltd. Şti.
+      </div>
+
+      <p class="section-subtitle">
+        Ödeme yapmak istediğiniz tutarı ve para birimini seçebilirsiniz.
+      </p>
+
+      <div class="payment-container">
+
+        <div class="payment-company">
+          GAZİ DESTEK SAVUNMA YAYINCILIK LTD. ŞTİ.
+        </div>
+
+        <div class="payment-subtitle">
+          Güvenli Online Ödeme
+        </div>
+
+        <label class="payment-label" for="paymentCurrency">
+          Ödeme Para Birimi
+        </label>
+
+        <select class="payment-select" id="paymentCurrency">
+          <option value="TRY">Türk Lirası (TL)</option>
+          <option value="EUR">Euro (EUR)</option>
+          <option value="USD">Amerikan Doları (USD)</option>
+        </select>
+
+        <label class="payment-label" for="paymentAmount">
+          Ödeme Tutarı
+        </label>
+
+        <input
+          class="payment-input"
+          type="number"
+          id="paymentAmount"
+          min="0.01"
+          step="0.01"
+          placeholder="Ödeme tutarını giriniz">
+
+        <label class="payment-label" for="paymentDescription">
+          Ödeme Açıklaması
+        </label>
+
+        <textarea
+          class="payment-textarea"
+          id="paymentDescription"
+          maxlength="300"
+          placeholder="Ödeme açıklamanızı yazabilirsiniz."></textarea>
+
+        <div class="payment-info">
+          Ödeme işlemleri, güvenli ödeme altyapısı üzerinden
+          gerçekleştirilecektir. Kart bilgileriniz Gazi Destek
+          internet sitesinde saklanmayacaktır.
+        </div>
+
+        <div class="payment-status">
+          <span class="payment-status-dot"></span>
+          Ödeme altyapısı hazırlanıyor
+        </div>
+
+        <button class="payment-button" type="button" disabled>
+          ÖDEME SİSTEMİ HENÜZ AKTİF DEĞİL
+        </button>
+
+        <div class="payment-security">
+          Güvenli ödeme ve kart koruması için
+          <strong>3D Secure</strong> entegrasyonu planlanmaktadır.
+        </div>
 
       </div>
     </div>
@@ -1001,9 +1210,8 @@ justify-content: center;
               data-sr="Međunarodna saradnja">
             Uluslararası İş Birliği
           </h3>
-          <p
-            data-tr="Türkiye – Sırbistan"
-            data-sr="Turska – Srbija">
+          <p data-tr="Türkiye – Sırbistan"
+             data-sr="Turska – Srbija">
             Türkiye – Sırbistan
           </p>
         </div>
