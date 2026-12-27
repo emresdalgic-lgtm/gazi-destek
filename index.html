@@ -85,7 +85,19 @@ header {
   justify-content: space-between;
   gap: 20px;
 }
+.brand-logo {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
 
+@media (max-width: 760px) {
+  .brand-logo {
+    width: 90px;
+    height: 90px;
+  }
+}
 .navlinks {
   display: flex;
   align-items: center;
@@ -630,6 +642,12 @@ footer strong {
 
 <header>
   <div class="wrap nav">
+  <a href="#anasayfa" aria-label="Gazi Destek Ana Sayfa">
+  <img
+    class="brand-logo"
+    src="Gazi%20Destek%20Ankara%20Kurumsal%20Armas%C4%B1.png"
+    alt="Gazi Destek Ankara Kurumsal Arması">
+</a>
 
     <nav class="navlinks">
       <a href="#hakkimizda" data-tr="Hakkımızda" data-sr="O nama">Hakkımızda</a>
