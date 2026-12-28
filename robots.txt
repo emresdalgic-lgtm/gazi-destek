@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emresdalgic-lgtm.github.io/gazi-destek/sitemap.xml
